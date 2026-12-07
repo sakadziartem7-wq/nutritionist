@@ -55,6 +55,16 @@
     }
   }
 
+  &--blog::before {
+    @media (min-width: $laptop) {
+      top: 245px;
+    }
+
+    @media (min-width: $desktop) {
+      top: 269px;
+    }
+  }
+
   > * {
     position: relative;
   }

@@ -1,0 +1,231 @@
+@use "../abstracts/variables" as *;
+@use "../abstracts/mixins" as *;
+
+.categories {
+  padding-top: 50px;
+  padding-bottom: 50px;
+
+  @media (min-width: $laptop) {
+    padding-top: 100px;
+    padding-bottom: 100px;
+  }
+
+  @media (min-width: $desktop) {
+    padding-bottom: 150px;
+  }
+
+  &__filters {
+    width: 100%;
+    padding: 20px;
+    border-radius: 0 0 10px 10px;
+    background: $dark-green-20;
+    scrollbar-width: none;
+    @include flex(flex-start, center, 12px);
+
+    @media (min-width: $laptop) {
+      gap: 67px;
+      padding: 30px 80px;
+    }
+
+    @media (min-width: $desktop) {
+      gap: 83px;
+      padding: 30px 150px;
+    }
+  }
+
+  &__filter {
+    flex-shrink: 0;
+    height: 48px;
+    font-weight: 500;
+    line-height: 150%;
+    white-space: nowrap;
+    background: transparent;
+    color: $grey-90;
+
+    &:first-child {
+      background: $dark-green-25;
+      border-color: $dark-green-30;
+      color: $white;
+      border: 1px solid $dark-green-30;
+      border-radius: 6px;
+      padding: 12px 20px;
+
+      &:hover {
+        background: $dark-green-60;
+      }
+    }
+
+    &:hover {
+      background: $dark-green-25;
+    }
+
+    @media (min-width: $laptop) {
+      font-size: 16px;
+    }
+
+    @media (min-width: $desktop) {
+      font-size: 18px;
+    }
+  }
+
+  &__list {
+    margin-top: 30px;
+    flex-direction: column;
+    @include flex(flex-start, stretch, 0);
+
+    @media (min-width: $laptop) {
+      margin-top: 50px;
+      flex-direction: row;
+      flex-wrap: wrap;
+    }
+  }
+
+  &__item {
+    border: 1px solid $green-85;
+    padding: 30px 30px 0 30px;
+    flex-direction: column;
+    @include flex(flex-start, center, 0);
+
+    &:nth-child(n + 4) {
+      display: none;
+    }
+
+    &:first-child {
+      border-radius: 10px 10px 0 0;
+    }
+
+    &:last-child {
+      border-radius: 0 0 10px 10px;
+    }
+
+    &:not(:first-child) {
+      border-top: none;
+    }
+
+    @media (min-width: $laptop) {
+      padding: 40px 40px 24px 40px;
+      flex: 0 0 50%;
+
+      &:nth-child(n + 4) {
+        display: flex;
+      }
+    }
+
+    @media (min-width: $desktop) {
+      padding: 50px 50px 0 50px;
+    }
+  }
+
+  &__item-title {
+    color: $grey-20;
+    font-family: $font-urbanist;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 150%;
+    align-self: flex-start;
+    text-align: left;
+    border-bottom: 3px solid $green-70;
+    padding: 8px 0;
+
+    @media (min-width: $laptop) {
+      font-size: 22px;
+    }
+
+    @media (min-width: $desktop) {
+      font-size: 24px;
+    }
+  }
+
+  &__img {
+    width: 262px;
+    margin-top: 30px;
+
+    @media (min-width: $laptop) {
+      width: 393px;
+      align-self: flex-end;
+      margin-top: 50px;
+    }
+
+    @media (min-width: $desktop) {
+      width: 531px;
+    }
+  }
+
+  &__info {
+    align-self: stretch;
+    margin: 0 -40px;
+    padding: 30px;
+    border-top: 1px solid $green-70;
+    flex-direction: column;
+    @include flex(flex-start, flex-start, 15px);
+
+    @media (min-width: $desktop) {
+      margin: 0 -50px;
+      padding: 50px 50px 30px 50px;
+    }
+  }
+
+  &__sab-title {
+    color: $grey-15;
+    font-family: $font-urbanist;
+    font-size: 18px;
+    font-weight: 600;
+    line-height: 150%;
+
+    @media (min-width: $laptop) {
+      font-size: 20px;
+      max-width: 427px;
+    }
+
+    @media (min-width: $desktop) {
+      font-size: 24px;
+      max-width: 540px;
+    }
+  }
+
+  &__row {
+    width: 100%;
+    flex-direction: column;
+    @include flex(flex-start, flex-start, 0);
+
+    @media (min-width: $laptop) {
+      flex-direction: row;
+      @include flex(space-between, center, 44px);
+    }
+  }
+
+  &__sab-text {
+    color: $grey-20;
+    font-family: $font-urbanist;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 150%;
+    margin-top: 8px;
+
+    @media (min-width: $laptop) {
+      max-width: 427px;
+    }
+
+    @media (min-width: $desktop) {
+      font-size: 18px;
+      max-width: 532px;
+      margin-top: 10px;
+    }
+  }
+
+  &__btn {
+    flex-shrink: 0;
+    width: 109px;
+    height: 49px;
+    margin-top: 24px;
+
+    @media (min-width: $laptop) {
+      margin-top: 0;
+    }
+
+    @media (min-width: $desktop) {
+      width: 136px;
+      height: 63px;
+    }
+  }
+}
