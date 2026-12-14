@@ -65,6 +65,16 @@
     }
   }
 
+  &--contact::before {
+    @media (min-width: $laptop) {
+      top: 242px;
+    }
+
+    @media (min-width: $desktop) {
+      top: 313px;
+    }
+  }
+
   > * {
     position: relative;
   }
