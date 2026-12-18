@@ -1,0 +1,1 @@
+$(function(){const n=$("#wrap"),o=$("#contact-button");$("#burger").on("click",function(){n.toggleClass("header__wrap--open"),o.toggleClass("header__button--open")})});
