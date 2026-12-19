@@ -16,6 +16,12 @@
     padding-bottom: 150px;
   }
 
+  &__image {
+    @media (min-width: $desktop) {
+      max-width: 1580px;
+    }
+  }
+
   &__img {
     width: 390px;
 
