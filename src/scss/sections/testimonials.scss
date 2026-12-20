@@ -14,13 +14,11 @@
 
   &__list {
     margin-top: 50px;
-    flex-direction: column;
-    @include flex(flex-start, center, 0);
+    overflow: hidden;
+    @include flex(flex-start, stretch, 20px);
 
     @media (min-width: $laptop) {
       margin-top: 60px;
-      flex-direction: row;
-      @include flex(flex-start, stretch, 20px);
     }
 
     @media (min-width: $desktop) {
@@ -33,19 +31,17 @@
     border-radius: 10px;
     border: 1px solid $green-90;
     background: $green-97;
+    flex-shrink: 0;
+    width: 100%;
 
-    &:nth-child(2),
-    &:nth-child(3) {
-      display: none;
+    @media (min-width: $laptop) {
+      padding: 30px;
+      flex-shrink: 0;
+      width: calc((100% - 60px) / 3.5);
+    }
 
-      @media (min-width: $laptop) {
-        display: block;
-        padding: 30px;
-      }
-
-      @media (min-width: $desktop) {
-        padding: 40px;
-      }
+    @media (min-width: $desktop) {
+      padding: 40px;
     }
   }
 
