@@ -257,6 +257,13 @@
   }
 
   &__icon {
+    transition: all 0.3s;
+    cursor: pointer;
+
+    &:hover {
+      filter: brightness(0.6);
+    }
+
     @media (min-width: $desktop) {
       width: 64px;
       height: 64px;

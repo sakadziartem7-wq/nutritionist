@@ -34,6 +34,21 @@
     }
   }
 
+  &__note {
+    color: $grey-30;
+    text-align: center;
+    font-family: $font-urbanist;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 150%;
+    margin-top: 10px;
+
+    @media (min-width: $desktop) {
+      font-size: 18px;
+      margin-top: 14px;
+    }
+  }
+
   &__button {
     width: 99px;
     height: 41px;
