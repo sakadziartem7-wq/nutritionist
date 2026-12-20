@@ -1,1 +1,1 @@
-$(function(){const n=$("#wrap"),o=$("#contact-button");$("#burger").on("click",function(){n.toggleClass("header__wrap--open"),o.toggleClass("header__button--open")})});
+$(function(){const o=$("#wrap"),e=$("#contact-button"),n=$("#burger"),t=$("body");n.on("click",function(){o.toggleClass("header__wrap--open"),e.toggleClass("header__button--open"),t.toggleClass("overhidden")})});
