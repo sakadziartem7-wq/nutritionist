@@ -3,3 +3,9 @@ img {
   height: auto;
   object-fit: cover;
 }
+
+body {
+  &.overhidden {
+    overflow: hidden;
+  }
+}

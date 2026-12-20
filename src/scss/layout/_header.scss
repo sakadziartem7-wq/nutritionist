@@ -39,12 +39,16 @@
   }
 
   &__burger {
-    width: 34px;
-    height: 34px;
     margin-left: auto;
 
     @media (min-width: $laptop) {
       display: none;
+    }
+
+    svg {
+      display: block;
+      width: 34px;
+      height: 34px;
     }
   }
 
