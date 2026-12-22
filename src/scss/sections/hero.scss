@@ -4,11 +4,8 @@
 .hero {
   overflow-x: hidden;
   padding-bottom: 50px;
-  flex-direction: column;
-  @include flex(flex-start, center, 0);
 
   @media (min-width: $laptop) {
-    flex-direction: row;
     padding-bottom: 115px;
   }
 
@@ -16,9 +13,18 @@
     padding-bottom: 150px;
   }
 
-  &__image {
+  &__inner {
+    width: 100%;
+    flex-direction: column;
+    @include flex(flex-start, center, 0);
+
+    @media (min-width: $laptop) {
+      flex-direction: row;
+    }
+
     @media (min-width: $desktop) {
-      max-width: 1580px;
+      max-width: 1758px;
+      margin-left: max(0px, calc((100vw - 1920px) / 2));
     }
   }
 
