@@ -14,8 +14,6 @@
 
   &__list {
     margin-top: 50px;
-    overflow: hidden;
-    @include flex(flex-start, stretch, 20px);
 
     @media (min-width: $laptop) {
       margin-top: 60px;
@@ -26,17 +24,23 @@
     }
   }
 
+  .slick-track {
+    display: flex;
+    gap: 20px;
+  }
+
+  .slick-track .slick-slide {
+    height: auto;
+  }
+
   &__item {
     padding: 24px;
     border-radius: 10px;
     border: 1px solid $green-90;
     background: $green-97;
-    flex-shrink: 0;
-    width: 100%;
 
     @media (min-width: $laptop) {
       padding: 30px;
-      flex-shrink: 0;
       width: calc((100% - 60px) / 3.5);
     }
 
@@ -67,7 +71,7 @@
 
     @media (min-width: $desktop) {
       font-size: 18px;
-      width: 427px;
+      max-width: 427px;
       margin-top: 50px;
     }
   }
