@@ -120,6 +120,10 @@
     background: $green-95;
     @include flex(center, center, 0);
 
+    &:hover {
+      background: $green-90;
+    }
+
     @media (min-width: $desktop) {
       width: 58px;
       height: 58px;

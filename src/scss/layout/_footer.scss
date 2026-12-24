@@ -64,16 +64,24 @@
     line-height: 150%;
     @include flex(flex-start, center, 6px);
 
-    @media (min-width: $laptop) {
-      order: 1;
-    }
-
     @media (min-width: $desktop) {
       gap: 20px;
       font-size: 18px;
     }
+
+    &.is-fixed {
+      position: fixed;
+      bottom: 20px;
+      z-index: 100;
+      color: $dark-green-15;
+    }
   }
 
+  &__top-slot {
+    @media (min-width: $laptop) {
+      order: 1;
+    }
+  }
   &__top-icon {
     width: 48px;
     height: 48px;

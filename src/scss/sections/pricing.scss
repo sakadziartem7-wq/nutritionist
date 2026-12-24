@@ -49,6 +49,7 @@
     background: $dark-green-20;
 
     &--btn {
+      font-family: $font-urbanist;
       background: transparent;
       border-radius: 100px;
       color: $grey-30;
@@ -83,6 +84,7 @@
     @media (min-width: $laptop) {
       margin-top: 40px;
       flex-direction: row;
+      align-items: stretch;
     }
 
     @media (min-width: $desktop) {
