@@ -33,6 +33,11 @@
     }
   }
 
+  .slick-track {
+    display: flex;
+    align-items: center;
+  }
+
   &__filter {
     flex-shrink: 0;
     height: 48px;

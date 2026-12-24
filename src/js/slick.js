@@ -38,6 +38,27 @@ $(window)
         slider.slick({
           slidesToShow: 1,
           slidesToScroll: 1,
+          swipeToSlide: true,
+          infinite: false,
+          arrows: false,
+          dots: false,
+          variableWidth: true,
+        });
+    } else if (slider.hasClass("slick-initialized")) slider.slick("unslick");
+  })
+  .trigger("resize");
+
+$(window)
+  .on("resize", function () {
+    const slider = $(".categories__filters");
+    slider.find("button").css("marginRight", window.innerWidth <= 1439 ? 12 : ""); // +
+
+    if (window.innerWidth <= 1439) {
+      if (!slider.hasClass("slick-initialized"))
+        slider.slick({
+          slidesToShow: 1,
+          slidesToScroll: 1,
+          swipeToSlide: true, // +
           infinite: false,
           arrows: false,
           dots: false,
